@@ -15,6 +15,7 @@ I build local-first tools for AI agents, durable personal memory systems, and ha
 | [`engram-install`](https://github.com/jerem-ai/engram-install) | Local memory for Claude Code and Codex on macOS. Install-only export of Engram. |
 | [`laptop-pressure-guard`](https://github.com/jerem-ai/laptop-pressure-guard) | Checks macOS memory pressure, swap ramp, and APFS disk headroom before background agent builds or tests. |
 | [`reflex-plane`](https://github.com/jerem-ai/reflex-plane) | Deterministic System-1 binary decision plane and Unix-socket daemon over local Ollama models with schema validation, consensus gates, and receipts. |
+| [`leyline-router`](https://github.com/jerem-ai/leyline-router) | Local-first, policy-driven OpenAI-compatible LLM router and gateway with routing tiers, fallbacks, and spend caps. |
 | [`claude-setup`](https://github.com/jerem-ai/claude-setup) | Zero-jargon Claude Code onboarding plugin with memory, Obsidian vault, and daily workflows. |
 | [`wow-forever-addons`](https://github.com/jerem-ai/wow-forever-addons) | One-command addon installer and updater for our WoW Forever group (Windows and Linux). |
 | [`port-angeles-plant-guide`](https://github.com/jerem-ai/port-angeles-plant-guide) | Illustrated native plant field guide for Port Angeles and the Olympic Peninsula trails. |
